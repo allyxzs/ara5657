@@ -1,0 +1,10 @@
+name: ara5657
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Kitchen Safety Chronicler — kitchen safety chronicler with timeline, milestones, notes and retrospective (ARA 5657, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5657:
+    main: src/main.cr
