@@ -1,0 +1,33 @@
+{
+ "n": 5657,
+ "name": "Kitchen Safety Chronicler",
+ "function": "kitchen safety chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#e9ff70",
+ "layout": "shield",
+ "port": 56570,
+ "defaults": [
+  26.0,
+  6.5,
+  3.0,
+  7.0
+ ],
+ "result": [
+  19.5,
+  2.79,
+  26.0,
+  25.0
+ ],
+ "inputs": [
+  "Safety events to record (kitchen safety habits)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 52 h64 l-6 44 H34 Z M22 52 h76 M60 52 V34 M44 34 h32\" fill=\"none\" stroke=\"#e9ff70\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M46 74 h28\" stroke=\"#e9ff70\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
